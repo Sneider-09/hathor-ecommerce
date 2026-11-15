@@ -1,0 +1,22 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+
+# Dependencias: instalar con Composer a partir de composer.lock
+/vendor/
+
+# Archivos generados por la aplicación que pueden contener datos privados
+/Recursos/Facturas/*
+/Recursos/Img/Avatar/*
+!/Recursos/Img/Avatar/avatar_defecto.png
+/Recursos/Img/Comprobantes/*
+!/Recursos/Img/Comprobantes/comprobante_defecto.png
+/Recursos/Img/Guias/*
+
+# Archivos generados o temporales del sistema/editor
+/.phpunit.cache/
+/.idea/
+/.vscode/
+Thumbs.db
+Desktop.ini
